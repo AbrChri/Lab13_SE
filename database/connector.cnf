@@ -1,0 +1,6 @@
+[client]
+host=localhost
+user=root
+password=
+database=genes_small
+port=3306
