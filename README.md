@@ -10,7 +10,6 @@ con calma anche prima dell'esame, per velocizzare l'avvio della prova.
 #### Argomenti
 
 - Utilizzo di Grafi con la libreria [NetworkX](https://networkx.org/)
-- Componenti connesse e visita in profondità
 - Ricorsione
 
 Il laboratorio è breve e serve anche a verificare che l'ambiente di lavoro (MySQL, Python, librerie, PyCharm) funzioni correttamente.
@@ -120,6 +119,6 @@ Lab13_SE/
  ```
 
 📝 **Da implementare: solo il file `model/model.py`**, nel metodo marcato con `# TODO`:
-- `visita_in_profondita_ricorsiva()` (esercizio 2)
+- `ricerca_cammino()` (esercizio 2)
 
 ⚠️ Il file `connector.cnf` contiene le credenziali di accesso al database: modificarle se necessario.
