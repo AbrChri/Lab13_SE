@@ -2,10 +2,13 @@
 
 ## Configurazione dei PC dei laboratori
 Prima di iniziare, configurare il PC del laboratorio seguendo **attentamente** la guida per l'installazione e la 
-configurazione dei vari strumenti: [Guida esame in laboratorio (v3)](https://www.dropbox.com/scl/fi/p7ojjfjmf1b9f42x28zzq/Guida-esame-in-laboratorio-v03.pdf?rlkey=f4dbxlt6g0h5lyj98whouz4ve&st=tkygwg4u&dl=0).
+configurazione dei vari strumenti: [Guida esame in laboratorio (v3)]([Guida esame in laboratorio v03.pdf](Guida%20esame%20in%20laboratorio%20v03.pdf)).
 
-La guida è disponibile anche sul Portale della Didattica e sarà inserita nel progetto d'esame: conviene leggerla 
+La guida sarà disponibile anche sul Portale della Didattica e inserita nel progetto d'esame: conviene leggerla 
 con calma anche prima dell'esame, per velocizzare l'avvio della prova.
+
+> **NOTA BENE:** Sebbene durante la simulazione sia consentito l'accesso a Internet, durante l'esame sarà possibile 
+> accedere esclusivamente agli indirizzi web riportati alla fine del file "_Guida esame in laboratorio.pdf_".
 
 #### Argomenti
 
@@ -13,6 +16,8 @@ con calma anche prima dell'esame, per velocizzare l'avvio della prova.
 - Ricorsione
 
 Il laboratorio è breve e serve anche a verificare che l'ambiente di lavoro (MySQL, Python, librerie, PyCharm) funzioni correttamente.
+
+> #### Il seguente laboratorio **NON è oggetto di valutazione** e costituisce un'esercitazione in preparazione all'esame.
 
 ---
 > **❗ ATTENZIONE:** 
