@@ -119,6 +119,7 @@ Lab13_SE/
 │   └── view.py
 │
 ├── genes_small.sql (DA IMPORTARE)
+├── Guida esame in laboratorio v03.pdf
 ├── requirements.txt
 └── main.py (DA ESEGUIRE)
  ```
