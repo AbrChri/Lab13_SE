@@ -8,7 +8,7 @@ La guida sarà disponibile anche sul Portale della Didattica e inserita nel prog
 con calma anche prima dell'esame, per velocizzare l'avvio della prova.
 
 > **NOTA BENE:** Sebbene durante la simulazione sia consentito l'accesso a Internet, durante l'esame sarà possibile 
-> accedere esclusivamente agli indirizzi web riportati alla fine del file "_Guida esame in laboratorio.pdf_".
+> accedere esclusivamente agli indirizzi web riportati alla fine del file "_Guida esame in laboratorio v03.pdf_".
 
 #### Argomenti
 
