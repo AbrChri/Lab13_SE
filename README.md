@@ -2,7 +2,7 @@
 
 ## Configurazione dei PC dei laboratori
 Prima di iniziare, configurare il PC del laboratorio seguendo **attentamente** la guida per l'installazione e la 
-configurazione dei vari strumenti: [Guida esame in laboratorio (v3)]([Guida esame in laboratorio v03.pdf](Guida%20esame%20in%20laboratorio%20v03.pdf)).
+configurazione dei vari strumenti: [Guida esame in laboratorio v03.pdf](Guida%20esame%20in%20laboratorio%20v03.pdf).
 
 La guida sarà disponibile anche sul Portale della Didattica e inserita nel progetto d'esame: conviene leggerla 
 con calma anche prima dell'esame, per velocizzare l'avvio della prova.
